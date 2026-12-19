@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 710c595c1f0d2c24b9258f7c75f53938, type: 3}
+  m_Name: merchant_first
+  m_EditorClassIdentifier: Assembly-CSharp::Kibir.Dialogue
+  lines:
+  - speaker: "Pe\xE7eli T\xFCccar"
+    text: "G\xF6kten biri d\xFC\u015Ft\xFC dediler. \u0130nanmam\u0131\u015Ft\u0131m."
+  - speaker: Erlik
+    text: "Buray\u0131 ben yaratt\u0131m. Bu hale nas\u0131l geldi?"
+  - speaker: "Pe\xE7eli T\xFCccar"
+    text: "Yukar\u0131dakiler adalar\u0131 u\xE7mas\u0131n diye topra\u011F\u0131m\u0131za
+      kaz\u0131k \xE7akt\u0131. \u0130\xE7inden s\u0131zan b\xFCy\xFC hepimizi t\xFCketiyor."
+  - speaker: Erlik
+    text: "G\xF6\u011Fe d\xF6nmem gerek."
+  - speaker: "Pe\xE7eli T\xFCccar"
+    text: "Demek h\xE2l\xE2 yukar\u0131 bak\u0131yorsun... Bo\u015F elle o kadar
+      uza\u011Fa gidemezsin. Al bunu."
+  - speaker: "Pe\xE7eli T\xFCccar"
+    text: "S\u0131radan bir k\u0131l\u0131\xE7. Ama bizim elimizden \xE7\u0131kt\u0131."
+  - speaker: 
+    text: "K\u0131l\u0131c\u0131 ald\u0131n. Vurmak i\xE7in J'ye bas."

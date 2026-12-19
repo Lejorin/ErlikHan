@@ -1,0 +1,28 @@
+# Unity'nin kendisinin yeniden ürettiği klasörler
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# IDE dosyaları
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.slnx
+*.user
+*.pidb
+*.suo
+
+# Derlenmiş oyun ve kişisel dosyalar
+*.apk
+*.aab
+*.unitypackage
+.DS_Store
+Thumbs.db
